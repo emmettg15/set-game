@@ -1,0 +1,50 @@
+.classic-substatus {
+  display: flex;
+  gap: 8px;
+}
+
+/* Shared summary card used by Classic / Blitz / Survival / Duel. */
+.summary {
+  width: min(440px, 100%);
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.summary h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.summary-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 8px;
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.summary-grid > div > span {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.summary-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}

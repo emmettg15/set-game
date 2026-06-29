@@ -1,0 +1,84 @@
+.howto {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: max(20px, env(safe-area-inset-top)) 18px 40px;
+}
+
+.howto-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.howto-head h1 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.howto-body p {
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.howto-body h2 {
+  font-size: 1.05rem;
+  margin: 24px 0 8px;
+}
+
+.howto-example {
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 14px;
+  margin: 16px 0;
+  box-shadow: var(--shadow);
+}
+
+.ex-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.ex-badge {
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+}
+
+.ex-badge.ok { background: color-mix(in srgb, var(--good) 18%, transparent); color: var(--good); }
+.ex-badge.no { background: color-mix(in srgb, var(--bad) 18%, transparent); color: var(--bad); }
+
+.ex-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.ex-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 360px;
+}
+
+.ex-cards .set-card { pointer-events: none; }
+
+.howto-list {
+  line-height: 1.7;
+  padding-left: 1.1rem;
+  color: var(--text);
+}
+
+.howto-tip {
+  margin-top: 20px;
+  padding: 12px 14px;
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}

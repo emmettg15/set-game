@@ -1,0 +1,86 @@
+.set-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  padding: 0;
+  background: var(--card-bg);
+  border: 2px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.1s ease,
+    border-color 0.12s ease,
+    box-shadow 0.12s ease,
+    background 0.12s ease;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.set-card:hover:not(.is-disabled) {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lift);
+}
+
+.set-card:active:not(.is-disabled) {
+  transform: translateY(0);
+}
+
+.set-card-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 10% 8%;
+}
+
+.set-card.is-selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft), var(--shadow-lift);
+}
+
+.set-card.state-correct {
+  border-color: var(--good);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--good) 30%, transparent), var(--shadow-lift);
+  animation: card-pop 0.32s ease;
+}
+
+.set-card.state-wrong {
+  border-color: var(--bad);
+  animation: card-shake 0.34s ease;
+}
+
+.set-card.state-hint {
+  border-color: var(--warn);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--warn) 35%, transparent), var(--shadow-lift);
+}
+
+.set-card.is-disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.cb-glyph {
+  position: absolute;
+  top: 6px;
+  left: 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+
+@keyframes card-pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+@keyframes card-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}

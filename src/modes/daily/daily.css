@@ -1,0 +1,120 @@
+.daily-slots {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.daily-slots .slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  font-weight: 800;
+  color: var(--text-muted);
+  transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.daily-slots .slot.filled {
+  background: var(--good);
+  border-color: var(--good);
+  color: #fff;
+  transform: scale(1.06);
+}
+
+.daily-substatus {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 1.6em;
+}
+
+.daily-msg {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.daily-result {
+  width: min(460px, 100%);
+}
+
+.daily-histogram {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: left;
+}
+
+.hist-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.hist-row {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.hist-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.hist-bar-wrap {
+  background: var(--surface-2);
+  border-radius: 6px;
+  overflow: hidden;
+  height: 22px;
+}
+
+.hist-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  min-width: 22px;
+  padding: 0 7px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}
+
+.hist-bar.is-here {
+  background: var(--good);
+}
+
+.share-btn {
+  align-self: center;
+}
+
+.daily-practice {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.daily-practice input[type='date'] {
+  font-family: inherit;
+  padding: 0.45rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
